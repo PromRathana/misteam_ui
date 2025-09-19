@@ -1,0 +1,126 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Our Services",
+    "products": "Products",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "header": {
+    "greeting": "Hi, {{name}}",
+    "logout": "Logout",
+    "loginRegister": "Login / Register"
+  },
+  "hero": {
+    "title": "Building the Future of <span class=\"text-primary-light\">Digital</span> Business",
+    "subtitle": "Transform your operations with our intelligent ERP, HRM, and management system solutions.",
+    "cta": "Explore Solutions"
+  },
+  "products": {
+    "title": "Our Core Solutions",
+    "subtitle": "Systems that help grow your business."
+  },
+  "product": {
+    "viewDetails": "View Details",
+    "addToCart": "Add"
+  },
+  "product1": {
+    "name": "Production Management System",
+    "description": "Increase production line efficiency, track raw materials, and monitor product quality. Ideal for factories and enterprises."
+  },
+  "product2": {
+    "name": "Inventory Management System",
+    "description": "Manage stock, track all incoming and outgoing goods movements, and generate reports quickly. Suitable for wholesale and retail businesses."
+  },
+  "product3": {
+    "name": "Human Resource Management (HRM) System",
+    "description": "Manage employee information, payroll, leave requests, and performance reviews. Makes administrative work easy."
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "We provide comprehensive services to support your business."
+  },
+  "service1": {
+    "name": "Consultation",
+    "description": "We provide advice on designing a management system that meets the needs of your business."
+  },
+  "service2": {
+    "name": "System Implementation",
+    "description": "Our team of experts will install and configure your management system efficiently."
+  },
+  "service3": {
+    "name": "Training",
+    "description": "We offer training courses to ensure your team can use the system proficiently."
+  },
+  "service4": {
+    "name": "Support & Maintenance",
+    "description": "Providing system support and maintenance to ensure your business runs smoothly."
+  },
+  "news": {
+    "title": "Latest News & Articles",
+    "subtitle": "Follow the latest updates from us.",
+    "readMore": "Read more"
+  },
+  "news1": {
+    "title": "Ambassador of the Republic of Korea to Cambodia visited..."
+  },
+  "news2": {
+    "title": "Learning new things has no limits..."
+  },
+  "news3": {
+    "title": "MIS TEAMS members' trip to Mondulkiri province..."
+  },
+  "gallery": {
+    "title": "Photos From Our Projects",
+    "subtitle": "Insights into our successful implementations."
+  },
+  "footer": {
+    "aboutTitle": "About Us",
+    "aboutLink1": "Our Services",
+    "aboutLink2": "Products",
+    "aboutLink3": "Blog",
+    "aboutLink4": "Contact Us",
+    "aboutLink5": "Become a Partner",
+    "contactTitle": "Contact",
+    "address": "Address: Padang Village, Ream Commune, Prey Nob District, Sihanoukville Province",
+    "followUs": "Follow us on Facebook",
+    "emailUsTitle": "Email Us",
+    "form": {
+      "name": "Name",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send Message"
+    },
+    "generate": "Generate",
+    "generating": "Generating...",
+    "generateError": "Please enter a name and subject first.",
+    "copyright": "Copyright © 2022 by MIS TEAMS. All rights reserved."
+  },
+  "cart": {
+    "title": "Your Cart",
+    "close": "Close cart",
+    "empty": "Your cart is currently empty. Start shopping to add items!",
+    "remove": "Remove {{name}}",
+    "subtotal": "Subtotal",
+    "checkout": "Proceed to Checkout",
+    "ariaLabel": "Shopping cart with {{itemCount}} items"
+  },
+  "login": {
+    "welcome": "Welcome Back",
+    "createAccount": "Create Account",
+    "loginToContinue": "Login to continue",
+    "joinUs": "Join us today!",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "processing": "Processing...",
+    "loginButton": "Login",
+    "registerButton": "Register",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?"
+  },
+  "productDetail": {
+    "addToCart": "Add to Cart"
+  }
+}
